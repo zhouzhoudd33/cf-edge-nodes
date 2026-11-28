@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-11-28T05:21:14.998Z",
-  "generated_utc8": "2026-11-28 13:21:14",
+  "generated_utc": "2026-11-28T19:15:28.628Z",
+  "generated_utc8": "2026-11-29 03:15:28",
   "lines_total": 113,
   "ddns_domains": 13,
-  "candidates_probed": 498,
-  "verified_ok": 489,
+  "candidates_probed": 494,
+  "verified_ok": 486,
   "verify_fallback_used": false,
-  "probe_seconds": 12,
+  "probe_seconds": 7,
   "ip_entries_final": 100,
   "hk_kept": 10,
   "hk_total_seen": 100,
@@ -44,7 +44,7 @@
       "kind": "txt",
       "region": "TW",
       "ok": true,
-      "added": 14
+      "added": 11
     },
     {
       "url": "https://bestcf.pages.dev/random-region/HK/100.txt",
@@ -58,7 +58,7 @@
       "kind": "txt",
       "region": "AUTO",
       "ok": true,
-      "added": 100
+      "added": 97
     },
     {
       "url": "https://addressesapi.090227.xyz/CloudFlareYes",
@@ -79,7 +79,7 @@
       "kind": "txt",
       "region": "AUTO",
       "ok": true,
-      "added": 3
+      "added": 4
     }
   ]
 }
