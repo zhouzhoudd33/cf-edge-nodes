@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-11-28T19:15:28.628Z",
-  "generated_utc8": "2026-11-29 03:15:28",
+  "generated_utc": "2026-11-29T04:23:30.144Z",
+  "generated_utc8": "2026-11-29 12:23:30",
   "lines_total": 113,
   "ddns_domains": 13,
-  "candidates_probed": 494,
-  "verified_ok": 486,
+  "candidates_probed": 485,
+  "verified_ok": 472,
   "verify_fallback_used": false,
-  "probe_seconds": 7,
+  "probe_seconds": 10,
   "ip_entries_final": 100,
   "hk_kept": 10,
   "hk_total_seen": 100,
@@ -79,7 +79,7 @@
       "kind": "txt",
       "region": "AUTO",
       "ok": true,
-      "added": 4
+      "added": 3
     }
   ]
 }
