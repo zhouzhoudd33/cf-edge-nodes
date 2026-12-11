@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-10T01:53:42.119Z",
-  "generated_utc8": "2026-12-10 09:53:42",
+  "generated_utc": "2026-12-11T04:56:31.907Z",
+  "generated_utc8": "2026-12-11 12:56:31",
   "lines_total": 113,
   "ddns_domains": 13,
-  "candidates_probed": 464,
-  "verified_ok": 455,
+  "candidates_probed": 467,
+  "verified_ok": 459,
   "verify_fallback_used": false,
-  "probe_seconds": 9,
+  "probe_seconds": 7,
   "ip_entries_final": 100,
   "hk_kept": 10,
-  "hk_total_seen": 78,
+  "hk_total_seen": 79,
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/sub/Cf-ipv4.json",
@@ -44,14 +44,14 @@
       "kind": "txt",
       "region": "TW",
       "ok": true,
-      "added": 9
+      "added": 6
     },
     {
       "url": "https://bestcf.pages.dev/random-region/HK/100.txt",
       "kind": "txt",
       "region": "HK",
       "ok": true,
-      "added": 78
+      "added": 79
     },
     {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/refs/heads/main/ipv4.txt",
@@ -79,7 +79,7 @@
       "kind": "txt",
       "region": "AUTO",
       "ok": true,
-      "added": 4
+      "added": 3
     }
   ]
 }
