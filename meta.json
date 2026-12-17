@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-12-16T20:31:10.704Z",
-  "generated_utc8": "2026-12-17 04:31:10",
+  "generated_utc": "2026-12-17T03:47:05.766Z",
+  "generated_utc8": "2026-12-17 11:47:05",
   "lines_total": 113,
   "ddns_domains": 13,
-  "candidates_probed": 454,
-  "verified_ok": 448,
+  "candidates_probed": 471,
+  "verified_ok": 463,
   "verify_fallback_used": false,
-  "probe_seconds": 8,
+  "probe_seconds": 7,
   "ip_entries_final": 100,
   "hk_kept": 10,
   "hk_total_seen": 75,
@@ -64,9 +64,8 @@
       "url": "https://addressesapi.090227.xyz/CloudFlareYes",
       "kind": "txt",
       "region": "AUTO",
-      "ok": false,
-      "added": 0,
-      "error": "HTTP 404"
+      "ok": true,
+      "added": 10
     },
     {
       "url": "https://ipdb.api.030101.xyz/?type=bestcf",
