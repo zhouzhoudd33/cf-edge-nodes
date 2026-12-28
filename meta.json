@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-28T03:45:21.501Z",
-  "generated_utc8": "2026-12-28 11:45:21",
+  "generated_utc": "2026-12-28T21:46:42.062Z",
+  "generated_utc8": "2026-12-29 05:46:42",
   "lines_total": 113,
   "ddns_domains": 13,
-  "candidates_probed": 476,
-  "verified_ok": 463,
+  "candidates_probed": 448,
+  "verified_ok": 440,
   "verify_fallback_used": false,
   "probe_seconds": 9,
   "ip_entries_final": 100,
   "hk_kept": 10,
-  "hk_total_seen": 65,
+  "hk_total_seen": 61,
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/NiREvil/vless/refs/heads/main/sub/Cf-ipv4.json",
@@ -51,14 +51,14 @@
       "kind": "txt",
       "region": "HK",
       "ok": true,
-      "added": 65
+      "added": 61
     },
     {
       "url": "https://raw.githubusercontent.com/joname1/BestCFip/refs/heads/main/ipv4.txt",
       "kind": "txt",
       "region": "AUTO",
       "ok": true,
-      "added": 99
+      "added": 91
     },
     {
       "url": "https://addressesapi.090227.xyz/CloudFlareYes",
@@ -66,7 +66,7 @@
       "region": "AUTO",
       "ok": false,
       "added": 0,
-      "error": "HTTP 500"
+      "error": "HTTP 404"
     },
     {
       "url": "https://ipdb.api.030101.xyz/?type=bestcf",
